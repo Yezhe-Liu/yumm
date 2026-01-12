@@ -1,0 +1,14 @@
+
+#ifndef RAINPL_TERMINATE_H
+#define RAINPL_TERMINATE_H
+
+// Include Files
+#include "rtwtypes.h"
+#include <cstddef>
+#include <cstdlib>
+
+// Function Declarations
+extern void rainpl_terminate();
+
+#endif
+
